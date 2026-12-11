@@ -8,13 +8,13 @@
   color-scheme: light;
   /* brand */
   --brand: #4A2470;        /* 深酒红: emphasis, the reporting date, the dark alert card */
-  --brand-soft: #ECE3F7;   /* rose tint: selected menu item, the main figure's card */
+  --brand-soft: #E0D0F3;   /* rose tint: selected menu item, the main figure's card */
   --brand-ink: #4A2470;    /* text on the rose tint (10:1) */
   --gold: #B8963E;         /* 古铜金: decoration only (the logo stripe) */
-  --page: #EFEDE9;         /* canvas behind the cards */
+  --page: #EDE8F5;         /* canvas behind the cards */
   --surface: #FFFFFF;      /* cards */
-  --surface-2: #F5F3EF;    /* soft fill: hover, tracks, code, side panel items */
-  --border: #E6E1DA;       /* hairlines */
+  --surface-2: #F5F2FA;    /* soft fill: hover, tracks, code, side panel items */
+  --border: #E4DDEE;       /* hairlines */
   --warm-grey: #8A8084;    /* lines and dashed note outline */
   /* text */
   --ink: #221B1D;          /* body text, 16:1 on white */
@@ -25,7 +25,7 @@
   --btn-hover: #000000;
   /* charts (validated: lightness band, chroma, CVD ΔE ≥ 16, ≥ 3:1 on card) */
   --accent: #9C2D80;       /* series 1: wine step */
-  --accent-soft: #ECE3F7;
+  --accent-soft: #E0D0F3;
   --series-2: #B08A33;     /* series 2: gold step */
   --series-3: #2370B5;     /* blue */
   --grid: #EEEAE4;
@@ -267,7 +267,7 @@ tr.clickable:hover { background: var(--surface-2); }
 .cal-dow + .cal-dow, .cal-day:not(:nth-child(7n + 1)) { border-left: 1px solid var(--grid); }
 .cal-day { min-height: 104px; padding: 6px; border-top: 1px solid var(--grid); display: flex; flex-direction: column; gap: 4px; cursor: pointer; min-width: 0; position: relative; }
 .cal-dow + .cal-day, .cal-grid > .cal-day:nth-child(-n + 14) { border-top: 0; }
-.cal-day.weekend { background: #FBFAF8; }
+.cal-day.weekend { background: #FAF8FD; }
 .cal-day:hover { background: #F8F5FC; }
 .cal-day.selected { background: #F6F1FC; box-shadow: inset 0 0 0 2px var(--brand); }
 .cal-day .d { font: inherit; font-size: 13px; font-weight: 650; color: var(--ink); width: 26px; height: 26px; border-radius: 50%; border: 0; background: transparent; display: grid; place-items: center; cursor: pointer; padding: 0; }
@@ -311,7 +311,7 @@ tr.clickable:hover { background: var(--surface-2); }
 .ag-sub { margin: 4px 0 14px; }
 .ag-section { font-size: 12.5px; color: var(--muted); margin: 18px 0 10px; }
 .agenda-item { display: flex; gap: 12px; align-items: center; width: 100%; text-align: left; font: inherit; border: 0; background: var(--surface-2); border-radius: 16px; padding: 11px 12px; margin-bottom: 8px; cursor: pointer; color: var(--ink); }
-.agenda-item:hover { background: #EFECE7; }
+.agenda-item:hover { background: #EEE9F5; }
 .agenda-item.overdue { box-shadow: inset 0 0 0 1.5px var(--overdue); }
 .ai-icon { width: 34px; height: 34px; border-radius: 11px; display: grid; place-items: center; flex: none; background: var(--note-bg); color: var(--note-ink); }
 .agenda-item.t-payment .ai-icon { background: var(--pay-bg); color: var(--pay-ink); }
